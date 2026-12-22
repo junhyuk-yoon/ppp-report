@@ -1,0 +1,9 @@
+{
+  "name": "ppp-report",
+  "description": "A Claude skill that writes work status reports in PPP (Progress, Plans, Problems) : status, progress, issues, next actions, and asks per workstream.",
+  "version": "0.1.0",
+  "author": {
+    "name": "junhyuk-yoon"
+  },
+  "license": "MIT"
+}
