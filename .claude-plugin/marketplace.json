@@ -1,0 +1,13 @@
+{
+  "name": "ppp-report",
+  "owner": {
+    "name": "junhyuk-yoon"
+  },
+  "plugins": [
+    {
+      "name": "ppp-report",
+      "source": "./",
+      "description": "A Claude skill that writes work status reports in PPP (Progress, Plans, Problems) : status, progress, issues, next actions, and asks per workstream."
+    }
+  ]
+}
